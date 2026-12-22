@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/siddhesh-bansal-646a98325/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn"/></a>
   <a href="https://siddhesh1420.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=google-chrome&logoColor=2DD4BF" alt="Portfolio"/></a>
-  <a href="mailto:siddheshb@iitbhilai.ac.in"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=2DD4BF" alt="Email"/></a>
+  <a href="mailto:siddheshdiptil@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=2DD4BF" alt="Email"/></a>
   <a href="https://github.com/Siddhesh1420"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=2DD4BF" alt="GitHub"/></a>
 </p>
 
@@ -22,7 +22,7 @@ STATUS   : COMPILED_ACTIVE
 ROLE     : AI Systems & Quantitative Modeling Engineer
 BASE     : IIT Bhilai — B.Tech, Data Science & AI (2024–2028, CPI 9.15/10)
 HONORS   : Ranked 10th All-IITs in Inter-IIT Tech Meet 14.0 (High Prep 1 - Quant Trading)
-CONTACT  : siddheshb@iitbhilai.ac.in · +91 73107 98730
+CONTACT  : siddheshdiptil@gmail.com
 ```
 
 ---
@@ -40,10 +40,10 @@ Undergrad at IIT Bhilai operating at the intersection of **multi-agent state mac
 
 | System | Architecture & Impact | Stack | Status |
 |:---|:---|:---|:---:|
-| [**`TravelMind-AI`**](https://github.com/siddheshbansal/TravelMind-AI) | Supervisor-based 4-agent LangGraph pipeline (Orchestrator → Research → Planner → Writer) with conditional retry DAGs and 6 live APIs (SerpApi, Tavily, Indian Railways) | LangGraph · Groq · Ollama (Qwen 2.5 7B) · FastAPI · LangSmith | `active` |
+| [**`TravelMind-AI`**](https://github.com/Siddhesh1420/travelmind-ai) | Supervisor-based 4-agent LangGraph pipeline (Orchestrator → Research → Planner → Writer) with conditional retry DAGs and 6 live APIs (SerpApi, Tavily, Indian Railways) | LangGraph · Groq · Ollama (Qwen 2.5 7B) · FastAPI · LangSmith | `active` |
 | [**`LOB-Quant-Engine`**](https://github.com/siddheshbansal/inter-iit-quant) | Intraday trading system on 1s LOB data; Ridge Z-score signal model + ADX/ATR regime classifier (**35.0% & 36.35% ann. return**, max DD 1.07% & 6.62%) | Python · NumPy · pandas · scikit-learn · Market Microstructure | `active` |
-| [**`MedQuery-RAG`**](https://github.com/siddheshbansal/MedQuery) | Context-aware medical QA engine; chunking & embedding pipeline with Groq-hosted LLM generation and modular streaming endpoints | FastAPI · ChromaDB · Sentence-Transformers · Groq · React | `active` |
-| [**`TweetSense`**](https://github.com/siddheshbansal/TweetSense) | End-to-end disaster tweet classification platform; fine-tuned DistilBERT transformer on 7.6k+ samples (**84% Acc & F1**) with inference telemetry | DistilBERT · PyTorch · FastAPI · React · Docker · AWS EC2 | `prod` |
+| [**`MedQuery-RAG`**](https://github.com/Siddhesh1420/medquery-ai) | Context-aware medical QA engine; chunking & embedding pipeline with Groq-hosted LLM generation and modular streaming endpoints | FastAPI · ChromaDB · Sentence-Transformers · Groq · React | `active` |
+| [**`TweetSense`**](https://github.com/Siddhesh1420/disaster-tweet-classifier) | End-to-end disaster tweet classification platform; fine-tuned DistilBERT transformer on 7.6k+ samples (**84% Acc & F1**) with inference telemetry | DistilBERT · PyTorch · FastAPI · React · Docker · AWS EC2 | `offline,redeploying` |
 
 ---
 
