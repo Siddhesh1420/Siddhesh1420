@@ -9,7 +9,7 @@
 <p>
   <a href="https://siddhesh1420.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=google-chrome&logoColor=2DD4BF" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/siddhesh-bansal-646a98325/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn"></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email"></a>
+  <a href="mailto:siddheshdiptil@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email"></a>
   <a href="https://github.com/Siddhesh1420?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0D1117?style=for-the-badge&logo=github&logoColor=2DD4BF" alt="Repositories"></a>
 </p>
 
@@ -52,14 +52,16 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Siddhesh1420/PriorRG-Disease-Extension">PriorRG extension</a></h3>
-      <p>Extension of the PriorRG chest X-ray report generation model. TODO: one line on what you changed.</p>
-      <p><b>Result:</b> TODO: AUROC x, F1 y.</p>
-      <p><sub>PyTorch · TODO</sub></p>
+      <p>Extension of the PriorRG chest X-ray report generation model. Adds a prior-report fusion module and fine-tunes on a Pneumonia / Pneumothorax subset.</p>
+<p><b>Result:</b> Pneumonia F1 0.70 → 0.77 and Pneumothorax F1 0.62 → 0.63 versus the fine-tuned baseline (594-sample test set, 1 epoch). Preliminary.</p>
+<p><sub>PyTorch · PriorRG · CheXbert</sub></p>
     </td>
   </tr>
 </table>
 
-More: an **MCP expense tracker** (five tools over stdio and HTTP, SQLite).
+More:
+- **[Gestura](https://github.com/Siddhesh1420/Gestura):** touchless gesture control for two laptops, first with a Raspberry Pi hub and then serverless peer-to-peer. I built the Bi-LSTM gesture classifier and its ONNX inference. Team project, DSP301 AI/ML Lab.
+- **MCP expense tracker:** five tools over stdio and HTTP, SQLite.
 
 <!--
 ## Open source
@@ -85,7 +87,7 @@ Intraday system on 1-second limit-order-book data: a Ridge z-score signal model 
 | Annualised return | 35.00% | 36.35% |
 | Max drawdown | 1.07% | 6.62% |
 
-TODO: link a repo or write-up, and state the data and test setup.
+Competition result. Code is not public; ask me for details.
 
 </details>
 
