@@ -53,7 +53,8 @@
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Siddhesh1420/PriorRG-Disease-Extension">PriorRG extension</a></h3>
       <p>Extension of the PriorRG chest X-ray report generation model. Adds a prior-report fusion module and fine-tunes on a Pneumonia / Pneumothorax subset.</p>
-      <p>Extension of the PriorRG chest X-ray report generation model. Adds a prior-report fusion module and fine-tunes on a Pneumonia / Pneumothorax subset.</p>
+<p><b>Result:</b> Pneumonia F1 0.70 → 0.77 and Pneumothorax F1 0.62 → 0.63 versus the fine-tuned baseline (594-sample test set, 1 epoch). Preliminary.</p>
+<p><sub>PyTorch · PriorRG · CheXbert</sub></p>
     </td>
   </tr>
 </table>
