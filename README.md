@@ -18,97 +18,95 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/proof-light.svg">
   <img src="./assets/proof-dark.svg" width="100%" alt="TweetSense 84.0% F1. TravelMind 4 agents over 6 live APIs. 10th of all IITs at Inter-IIT 14.0 Quant. DSAI Club selected 50+ members.">
 </picture>
-<!-- BANNER:END -->
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/siddhesh-bansal-646a98325/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn"/></a>
-  <a href="https://siddheshbansal.github.io"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=google-chrome&logoColor=2DD4BF" alt="Portfolio"/></a>
-  <a href="mailto:siddheshb@iitbhilai.ac.in"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=2DD4BF" alt="Email"/></a>
-  <a href="https://github.com/Siddhesh1420/Siddhesh1420"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=2DD4BF" alt="GitHub"/></a>
-</p>
+## Now
 
-</div>
+- **MedQuery:** building an evaluation set and Ragas baseline, then corrective RAG and guardrails.
+- **TravelMind:** moving secrets out of code, adding auth, Docker and GitHub Actions CI.
+- **Open source:** working toward my first merged outside PRs.
+- Coordinating the **DSAI Club** at IIT Bhilai.
 
-```
-STATUS   : COMPILED_ACTIVE
-ROLE     : AI Systems & Quantitative Modeling Engineer
-BASE     : IIT Bhilai — B.Tech, Data Science & AI (2024–2028, CPI 9.15/10)
-HONORS   : Ranked 10th All-IITs in Inter-IIT Tech Meet 14.0 (High Prep 1 - Quant Trading)
-CONTACT  : siddheshb@iitbhilai.ac.in · +91 73107 98730
-```
+## Projects
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Siddhesh1420/travelmind-ai">TravelMind AI</a></h3>
+      <p>Voice-enabled trip planner. A four-agent LangGraph supervisor (orchestrator, research, planner, writer) over six live APIs, with retry logic.</p>
+      <p><b>Result:</b> agent success rate on 15 trip requests, coming.</p>
+      <p><sub>LangGraph · FastAPI · MCP · Groq / Ollama</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Siddhesh1420/medquery-ai">MedQuery</a></h3>
+      <p>Medical question answering over uploaded documents. Chroma retrieval and a Groq-hosted LLM.</p>
+      <p><b>Result:</b> Ragas baseline coming. Next: corrective RAG, self-RAG, guardrails.</p>
+      <p><sub>FastAPI · ChromaDB · Sentence-Transformers · Groq</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Siddhesh1420/disaster-tweet-classifier">TweetSense</a></h3>
+      <p>Disaster tweet classifier. Fine-tuned DistilBERT with a FastAPI and React app.</p>
+      <p><b>Result:</b> 84.0% accuracy and F1 on 7,600+ tweets. Demo offline, redeploying.</p>
+      <p><sub>DistilBERT · FastAPI · React · Docker</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Siddhesh1420/PriorRG-Disease-Extension">PriorRG extension</a></h3>
+      <p>Extension of the PriorRG chest X-ray report generation model. TODO: one line on what you changed.</p>
+      <p><b>Result:</b> TODO: AUROC x, F1 y.</p>
+      <p><sub>PyTorch · TODO</sub></p>
+    </td>
+  </tr>
+</table>
 
-### `$ whoami`
+More: an **MCP expense tracker** (five tools over stdio and HTTP, SQLite).
 
-Undergrad at IIT Bhilai operating at the intersection of **multi-agent state machines, RAG architectures, and quantitative market-microstructure systems**. I build resilient supervisor-orchestrated agent DAGs, high-throughput retrieval pipelines, and statistical signal generation models.
+<!--
+## Open source
+Uncomment this after your first merged PR. Anyone can check the link below.
 
-- **Current**: Coordinator @ **DSAI Club, IIT Bhilai** · Engineering voice-enabled agent supervisors and structured LLM routing.
-- **Core Focus**: LangGraph multi-agent DAGs, hybrid vector search (Chroma + SentenceTransformers), and intraday Limit Order Book (LOB) statistical arbitrage.
+- [All merged PRs](https://github.com/search?type=pullrequests&q=author%3ASiddhesh1420+is%3Amerged+-user%3ASiddhesh1420)
+- repo: what you fixed ([#123](link))
+-->
 
----
+## Leadership
 
-### `$ ps aux --systems`
+- **Coordinator**, DSAI Club, IIT Bhilai (Apr 2026 to present): technical workshops on deep learning and ML; ran a two-phase selection for 50+ members.
+- **Convenor**, Fintech Society, IIT Bhilai (Aug 2025 to May 2026): quant finance workshops, backtesting sessions, algorithmic trading hackathons.
+- **Certified mentor**, Student Mentorship Program, IIT Bhilai.
 
-| System | Architecture & Impact | Stack | Status |
-|:---|:---|:---|:---:|
-| [**`TravelMind-AI`**](https://github.com/siddheshbansal/TravelMind-AI) | Supervisor-based 4-agent LangGraph pipeline (Orchestrator → Research → Planner → Writer) with conditional retry DAGs and 6 live APIs (SerpApi, Tavily, Indian Railways) | LangGraph · Groq · Ollama (Qwen 2.5 7B) · FastAPI · LangSmith | `active` |
-| [**`LOB-Quant-Engine`**](https://github.com/siddheshbansal/inter-iit-quant) | Intraday trading system on 1s LOB data; Ridge Z-score signal model + ADX/ATR regime classifier (**35.0% & 36.35% ann. return**, max DD 1.07% & 6.62%) | Python · NumPy · pandas · scikit-learn · Market Microstructure | `active` |
-| [**`MedQuery-RAG`**](https://github.com/siddheshbansal/MedQuery) | Context-aware medical QA engine; chunking & embedding pipeline with Groq-hosted LLM generation and modular streaming endpoints | FastAPI · ChromaDB · Sentence-Transformers · Groq · React | `active` |
-| [**`TweetSense`**](https://github.com/siddheshbansal/TweetSense) | End-to-end disaster tweet classification platform; fine-tuned DistilBERT transformer on 7.6k+ samples (**84% Acc & F1**) with inference telemetry | DistilBERT · PyTorch · FastAPI · React · Docker · AWS EC2 | `prod` |
+<details>
+<summary><b>Quant project: intraday LOB trading engine (Inter-IIT Tech Meet 14.0)</b></summary>
 
----
+Intraday system on 1-second limit-order-book data: a Ridge z-score signal model with an ADX/ATR regime classifier. Ranked 10th among all IITs in the Quant Trading challenge.
 
-### `$ cat quant_performance.log`
+| Metric | Asset X | Asset Y |
+|---|---|---|
+| Annualised return | 35.00% | 36.35% |
+| Max drawdown | 1.07% | 6.62% |
 
-```
-========================================================================================
-METRIC                   TARGET          EBX ASSET            EBY ASSET          STATUS
-========================================================================================
-Annualized Return        > 20.00%        35.00%               36.35%             PASSED
-Max Drawdown (MDD)       < 10.00%        1.07%                6.62%              PASSED
-Data Granularity         --              1-second LOB         1-second LOB       OPTIMAL
-Regime Classification    --              ADX / ATR Gated      ADX / ATR Gated    ACTIVE
-========================================================================================
-```
+TODO: link a repo or write-up, and state the data and test setup.
 
----
+</details>
 
-### `$ cat routing_table.yaml`
+<details>
+<summary><b>Stack</b></summary>
 
-```yaml
-orchestration_and_agents: [LangGraph, LangChain, Multi-Agent DAGs, Tool-Calling, LangSmith, MCP]
-machine_learning_and_nlp: [PyTorch, Hugging Face Transformers, DistilBERT, LoRA/PEFT, scikit-learn, Sentence-Transformers]
-retrieval_and_databases : [ChromaDB, FAISS, Vector Search, SQL, NumPy, pandas]
-backend_and_infra       : [FastAPI, Pydantic, Docker, Docker Compose, AWS EC2, Git, Ollama]
-languages               : [Python, C, SQL, JavaScript, HTML/CSS]
-```
+- **Agents:** LangGraph, LangChain, tool calling, MCP, LangSmith
+- **ML and NLP:** PyTorch, Hugging Face Transformers, DistilBERT, LoRA/PEFT, scikit-learn, Sentence-Transformers
+- **Retrieval and data:** ChromaDB, FAISS, SQL, NumPy, pandas
+- **Backend and cloud:** FastAPI, Pydantic, Docker, Docker Compose, AWS EC2, Git, Ollama
+- **Languages:** Python, C, SQL, JavaScript, HTML/CSS
 
----
+</details>
 
-### `$ cat leadership_and_org.log`
+<details>
+<summary><b>Contribution graph</b></summary>
 
-- **Coordinator**, *Data Science & AI (DSAI) Club, IIT Bhilai* (Apr 2026 – Present)
-  - Leading technical workshops on Deep Learning & ML architectures; managed selection across 2 phases for 50+ members.
-- **Convenor**, *Fintech Society, IIT Bhilai* (Aug 2025 – May 2026)
-  - Spearheaded quantitative finance workshops, backtesting sessions, and algorithmic trading hackathons.
-- **Certified Mentor**, *Student Mentorship Program (SMP), IIT Bhilai*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Siddhesh1420/Siddhesh1420/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Siddhesh1420/Siddhesh1420/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution graph" src="https://raw.githubusercontent.com/Siddhesh1420/Siddhesh1420/output/github-contribution-grid-snake.svg">
+</picture>
 
----
-
-### `$ cat activity_graph`
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/siddheshbansal/siddheshbansal/main/assets/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Graph"/>
-</p>
-
----
-
-### `$ connect`
-
-```
-email    : siddheshb@iitbhilai.ac.in
-github   : https://github.com/siddheshbansal
-linkedin : https://linkedin.com/in/siddhesh-bansal
-terminal : siddhesh@iitbhilai:~$ exit
-```
+</details>
